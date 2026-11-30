@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#030a14">
+<title>Kantor AI Bekhu Gatua</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fit"><div class="shell">
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,3 58,17.5 58,46.5 32,61 6,46.5 6,17.5" fill="none" stroke="currentColor" stroke-width="3"/><text x="32" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor" font-family="Chakra Petch, sans-serif">AI</text></svg>
+      <div class="brand-t">Kantor AI<br>Bekhu Gatua</div>
+    </div>
+    <div class="title">
+      <h1>Kantor AI Bekhu Gatua</h1>
+      <p>Pusat Riset • Konten • Bisnis • Otomasi</p>
+    </div>
+    <div class="clock" aria-label="Waktu"><i class="dot on"></i><span>Papua (WIT)</span><b id="clock">--:--</b></div>
+  </header>
+
+  <div class="frame">
+    <nav class="side" id="nav" aria-label="Menu utama"></nav>
+
+    <main id="app">
+      <!-- Tampilan Dashboard -->
+      <section id="v-dashboard" class="view dash" data-view="dashboard">
+        <article class="card c-status" aria-labelledby="t-status">
+          <h2 id="t-status">Status Sistem</h2>
+          <div class="chip" id="chipSistem"></div>
+          <ul class="rows" id="statusRows"></ul>
+          <p class="mini" id="statusNote"></p>
+        </article>
+
+        <section class="card c-hero" aria-label="Ruang kerja utama">
+          <div class="hero-img"><img src="assets/tokoh.webp" alt="Ilustrasi karakter AI Kantor Bekhu Gatua" width="468" height="416"></div>
+          <div class="orbline" id="orbState" aria-live="polite">Siap. Pilih agen, lalu ketik atau bicara.</div>
+          <form class="cmd" id="cmdForm">
+            <div class="cmd-row">
+              <label class="sr" for="cmdAgent">Agen tujuan</label>
+              <select id="cmdAgent"></select>
+              <button type="button" id="micBtn" class="ghost" aria-pressed="false">Bicara</button>
+            </div>
+            <label class="sr" for="cmdText">Perintah</label>
+            <textarea id="cmdText" rows="2" placeholder="Tulis perintah untuk agen…"></textarea>
+            <div class="cmd-row">
+              <button type="submit" class="go" id="cmdGo">Kirim</button>
+              <label class="chk"><input type="checkbox" id="speakOn"> Bacakan jawaban</label>
+              <span class="mini" id="cmdMsg" role="status"></span>
+            </div>
+          </form>
+          <p class="vision">Visi: siap membantu riset, membuat konten, mempublikasikan, dan mengembangkan bisnis affiliate secara otomatis. <b>Sebagian belum aktif, lihat Status Sistem.</b></p>
+        </section>
+
+        <article class="card c-act" aria-labelledby="t-act">
+          <h2 id="t-act">Aktivitas Real-time</h2>
+          <ul class="rows" id="actRows"></ul>
+        </article>
+
+        <article class="card c-out" aria-labelledby="t-out">
+          <h2 id="t-out">Output Terbaru</h2>
+          <div id="outBox"></div>
+        </article>
+
+        <article class="card c-flow" aria-labelledby="t-flow">
+          <h2 id="t-flow">Alur Otomatis Kantor AI</h2>
+          <div class="flow" id="flow"></div>
+        </article>
+
+        <article class="card c-perf" aria-labelledby="t-perf">
+          <h2 id="t-perf">Kinerja <span id="perfTag"></span></h2>
+          <ul class="rows" id="perfRows"></ul>
+        </article>
+      </section>
+
+      <!-- Tampilan lain diisi oleh app.js -->
+      <section id="v-other" class="view other" hidden></section>
+    </main>
+  </div>
+  <footer class="foot">Dashboard ini tidak menampilkan data palsu sebagai data nyata. Angka dan status hanya berasal dari uji yang Anda jalankan di browser ini atau diberi label DEMO / catatan bertanggal.</footer>
+</div></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
